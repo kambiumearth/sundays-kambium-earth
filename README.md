@@ -66,3 +66,8 @@ GitHub refuses single files over 100 MB, so anything longer belongs on YouTube o
 - All colours and spacing are in `style.css`, in the `:root` block at the top.
 - Every booking link goes straight to Ticket Tailor ticket selection for 29 November (where the Winter Arc bundle also shows). It is `https://events.kambium.earth/checkout/new-session/id/9314775/chk/a66d615f0cc90706e5b39bc8201bd95f/`. Search for `new-session` to change them all at once.
 - To add a testimonial, search `index.html` for "To add a second" and copy the q-card block next to it. Use real quotes only.
+
+## Website building rules
+
+- Links to any page outside kambium.earth (anything not kambium.earth or a subdomain such as events.kambium.earth or sundays.kambium.earth) always open in a new tab: `target="_blank" rel="noopener"`. A small script at the end of `index.html` enforces this for links added later or by script, but write the attributes into new links anyway.
+- Links within kambium.earth and its subdomains (including Ticket Tailor checkout at events.kambium.earth) open in the same tab.

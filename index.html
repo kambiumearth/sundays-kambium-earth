@@ -352,9 +352,9 @@ if(kc==='yes2')kbPixel();
     <div>
       <ul class="links">
         <li>⇢ <a class="link" href="https://events.kambium.earth">All Kambium•Earth events</a></li>
-        <li>⇢ <a class="link" href="https://t.me/kambiumearth">Telegram channel</a></li>
-        <li>⇢ <a class="link" href="https://joshuaglass.substack.com">Articles and newsletter</a></li>
-        <li>⇢ <a class="link" href="https://instagram.com/kambium.earth">Instagram</a></li>
+        <li>⇢ <a class="link" href="https://t.me/kambiumearth" target="_blank" rel="noopener">Telegram channel</a></li>
+        <li>⇢ <a class="link" href="https://joshuaglass.substack.com" target="_blank" rel="noopener">Articles and newsletter</a></li>
+        <li>⇢ <a class="link" href="https://instagram.com/kambium.earth" target="_blank" rel="noopener">Instagram</a></li>
         <li>⇢ <a class="link" href="https://kambium.earth">Kambium•Earth home</a></li>
       </ul>
     </div>
@@ -364,7 +364,7 @@ if(kc==='yes2')kbPixel();
 </main>
 
 <footer>
-  <p>© 2025-2026 Kambium•Earth-Based Learning · <a href="https://kambium.earth">kambium.earth</a> · <a href="https://drive.proton.me/urls/AQDGAWS4RG#cQ1Fu6TGTJFh">Policies</a> · <a href="#top">Back to top</a> · <a href="#" id="kc-open">Cookie settings</a></p> <p>Joshua Glass · NIF 320036120</p></footer>
+  <p>© 2025-2026 Kambium•Earth-Based Learning · <a href="https://kambium.earth">kambium.earth</a> · <a href="https://drive.proton.me/urls/AQDGAWS4RG#cQ1Fu6TGTJFh" target="_blank" rel="noopener">Policies</a> · <a href="#top">Back to top</a> · <a href="#" id="kc-open">Cookie settings</a></p> <p>Joshua Glass · NIF 320036120</p></footer>
 
 <a class="btn primary mobile-book" href="https://events.kambium.earth/checkout/new-session/id/9314775/chk/a66d615f0cc90706e5b39bc8201bd95f/">Book a Sunday</a>
 
@@ -389,6 +389,10 @@ a.addEventListener('click',function(){if(window.fbq)fbq('trackCustom','BookClick
 b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)});
 h.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open');b.setAttribute('aria-expanded','false')})});
 document.querySelectorAll('.yt').forEach(function(y){y.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+y.dataset.id+'?autoplay=1&playsinline=1&rel=0';f.title=y.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';y.replaceWith(f)})});})();
+</script>
+<script>
+/* Site rule: any link outside kambium.earth (and its subdomains) opens in a new tab. Also catches links added by script. */
+document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[href^="http"]').forEach(function(a){var h=a.hostname.toLowerCase();if(h!=='kambium.earth'&&!/\.kambium\.earth$/.test(h)){a.target='_blank';a.rel='noopener';}});});
 </script>
 </body>
 </html>
