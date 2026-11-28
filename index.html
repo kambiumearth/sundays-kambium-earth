@@ -43,7 +43,7 @@ if(kc==='yes2')kbPixel();
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Lato:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261112a">
+<link rel="stylesheet" href="style.css?v=20261128a">
 </head>
 <body>
 
@@ -114,6 +114,13 @@ if(kc==='yes2')kbPixel();
   document.getElementById('hn-title').textContent=n[2];
   if(b)b.textContent='Book '+n[1]+' →';
   document.addEventListener('DOMContentLoaded',function(){var mb=document.querySelector('.mobile-book');if(mb)mb.textContent='Book '+n[1];});
+  /* Late request window for Sun 29 Nov: Sat 28 Nov 18:00 to Sun 29 Nov 10:30 Lisbon. Form: Tally 7XxEx6 */
+  var LR='https://tally.so/r/7XxEx6';
+  if(now>=Date.UTC(2026,10,28,18,0)&&now<Date.UTC(2026,10,29,10,30)){
+    if(b){b.textContent='Late request for Sun 29 Nov \u2192';b.href=LR;}
+    var m=document.querySelector('.nc-main');
+    if(m){var p=document.createElement('p');p.className='nc-late';p.innerHTML='Booking closed Saturday at 6 PM. Missed it? <a href="'+LR+'">Send a late request</a>. If space allows, you\u2019ll be able to book.';m.appendChild(p);}
+  }
 })();
 </script>
 

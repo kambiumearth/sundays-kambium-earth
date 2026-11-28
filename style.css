@@ -231,6 +231,9 @@ footer a{color:var(--rust6)}
 .nc-kicker{font-family:'Tenor Sans',serif;text-transform:uppercase;letter-spacing:.2em;font-size:.78rem;color:var(--rust);margin:0 0 .35em}
 .nc-title{font-family:'Tenor Sans',serif;font-size:clamp(1.15rem,2vw,1.45rem);line-height:1.25;color:var(--rust6);margin:0}
 .nc-title #hn-date{display:block;font-size:clamp(1.5rem,2.8vw,2rem);color:var(--bark);margin-bottom:.1em}
+/* Late request note (20261128a), shown only by script inside a late window */
+.nc-late{margin:.6em 0 0;font-size:.95rem;color:var(--body);max-width:46ch}
+.nc-late a{color:var(--rust);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .nc-dates{font-family:'Tenor Sans',serif;text-transform:uppercase;letter-spacing:.14em;font-size:.86rem;color:var(--rust);margin:0;display:flex;flex-wrap:wrap;gap:6px 18px}
 .nc-dates span{padding-bottom:3px;border-bottom:1px solid transparent}
 .nc-dates .past{text-decoration:line-through;opacity:.6}
