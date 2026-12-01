@@ -78,7 +78,7 @@ if(kc==='yes2')kbPixel();
     <p class="hero-place"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Sintra · Colares, Portugal</p>
     <p class="one">Six winter Sundays on Sintra Mountain, 10:30 to 16:30, for all ages.</p>
     <div class="btns">
-      <a class="btn light" id="hn-btn" href="https://events.kambium.earth/checkout/new-session/id/9314775/chk/a66d615f0cc90706e5b39bc8201bd95f/">Book Sun 29 Nov →</a>
+      <a class="btn light" id="hn-btn" href="https://events.kambium.earth/checkout/new-session/id/9314775/chk/a66d615f0cc90706e5b39bc8201bd95f/">Book Sun 13 Dec →</a>
       <a class="btn ghost" id="hn-arc" href="#join">All six Sundays</a>
     </div>
   </div>
@@ -88,21 +88,21 @@ if(kc==='yes2')kbPixel();
     <div class="nc-in">
       <div class="nc-main">
         <p class="nc-kicker">Next Sunday</p>
-        <p class="nc-title"><span id="hn-date">Sun 29 Nov</span> <span id="hn-title">Preparing for Winter: Wood, Fire and Acorns</span></p>
+        <p class="nc-title"><span id="hn-date">Sun 13 Dec</span> <span id="hn-title">The Craft Village and Winter Gift-Making</span></p>
       </div>
-      <p class="nc-dates" id="hn-dates"><span>29&nbsp;Nov</span><span>13&nbsp;Dec</span><span>17&nbsp;Jan</span><span>14&nbsp;Feb</span><span>7&nbsp;Mar</span><span>18&nbsp;Apr</span></p>
+      <p class="nc-dates" id="hn-dates"><span class="past">29&nbsp;Nov</span><span class="now">13&nbsp;Dec</span><span>17&nbsp;Jan</span><span>14&nbsp;Feb</span><span>7&nbsp;Mar</span><span>18&nbsp;Apr</span></p>
     </div>
   </div>
 </aside>
 <script>
-/* Sundays hero: shows the next Sunday. Dates and titles match Ticket Tailor es_2482274. */
+/* Sundays hero: shows the next Sunday. Each Sunday counts as past from its 10:30 start (Lisbon), same rule as the kambium.earth events list. Dates and titles match Ticket Tailor es_2482274. */
 (function(){
-  var s=[["2026-11-29T16:30:00Z","Sun 29 Nov","Preparing for Winter: Wood, Fire and Acorns"],
-         ["2026-12-13T16:30:00Z","Sun 13 Dec","The Craft Village and Winter Gift-Making"],
-         ["2027-01-17T16:30:00Z","Sun 17 Jan","Reading the Landscape: Water, Tracking and Bird Language"],
-         ["2027-02-14T16:30:00Z","Sun 14 Feb","Four Hours Without Shelter"],
-         ["2027-03-07T16:30:00Z","Sun 7 Mar","Wild Food, Cooking with Fire and Spring Arrival"],
-         ["2027-04-18T15:30:00Z","Sun 18 Apr","Camouflage, Invisibility and the Way of the Scout (Winter Arc and 4+ Sundays)"]];
+  var s=[["2026-11-29T10:30:00Z","Sun 29 Nov","Preparing for Winter: Wood, Fire and Acorns"],
+         ["2026-12-13T10:30:00Z","Sun 13 Dec","The Craft Village and Winter Gift-Making"],
+         ["2027-01-17T10:30:00Z","Sun 17 Jan","Reading the Landscape: Water, Tracking and Bird Language"],
+         ["2027-02-14T10:30:00Z","Sun 14 Feb","Four Hours Without Shelter"],
+         ["2027-03-07T10:30:00Z","Sun 7 Mar","Wild Food, Cooking with Fire and Spring Arrival"],
+         ["2027-04-18T09:30:00Z","Sun 18 Apr","Camouflage, Invisibility and the Way of the Scout (Winter Arc and 4+ Sundays)"]];
   var now=Date.now(),n=null;
   for(var i=0;i<s.length;i++){if(new Date(s[i][0]).getTime()>now){n=s[i];break;}}
   var b=document.getElementById('hn-btn'),a=document.getElementById('hn-arc');
