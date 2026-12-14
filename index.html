@@ -79,7 +79,7 @@ if(kc==='yes2')kbPixel();
     <p class="one">Six winter Sundays on Sintra Mountain, 10:30 to 16:30, for all ages.</p>
     <div class="btns">
       <a class="btn light" id="hn-btn" href="https://events.kambium.earth/checkout/new-session/id/9314775/chk/a66d615f0cc90706e5b39bc8201bd95f/">Book Sun 13 Dec →</a>
-      <a class="btn ghost" id="hn-arc" href="#join">The Winter Arc</a>
+      <a class="btn ghost" id="hn-arc" href="#join">The 4-Sunday Pass</a>
     </div>
   </div>
 </section>
@@ -102,11 +102,13 @@ if(kc==='yes2')kbPixel();
          ["2027-01-17T10:30:00Z","Sun 17 Jan","Reading the Landscape: Water, Tracking and Bird Language"],
          ["2027-02-14T10:30:00Z","Sun 14 Feb","Four Hours Without Shelter"],
          ["2027-03-07T10:30:00Z","Sun 7 Mar","Wild Food, Cooking with Fire and Spring Arrival"],
-         ["2027-04-18T09:30:00Z","Sun 18 Apr","Camouflage, Invisibility and the Way of the Scout (Winter Arc and 4+ Sundays)"]];
+         ["2027-04-18T09:30:00Z","Sun 18 Apr","Camouflage, Invisibility and the Way of the Scout (Winter Arc, 4-Sunday Pass and 4+ Sundays)"]];
   var now=Date.now(),n=null;
   for(var i=0;i<s.length;i++){if(new Date(s[i][0]).getTime()>now){n=s[i];break;}}
   var b=document.getElementById('hn-btn'),a=document.getElementById('hn-arc');
-  if(now>new Date("2026-12-10T21:00:00Z").getTime()&&a){a.remove();}
+  if(now>new Date("2027-01-14T21:00:00Z").getTime()&&a){a.remove();}
+  /* 4-Sunday Pass (Joshua, 14 Dec 2026): anything marked data-until disappears once that time has passed */
+  document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('[data-until]').forEach(function(e){if(Date.now()>new Date(e.getAttribute('data-until')).getTime())e.remove();});});
   var ds=document.querySelectorAll('#hn-dates span');
   for(var j=0;j<ds.length;j++){ds[j].className=(n&&s[j]===n)?'now':(new Date(s[j][0]).getTime()<now?'past':'');}
   if(!n){var x=document.querySelector('.next-call');if(x)x.remove();if(b){b.textContent='See the Sundays';b.href='#sundays';}return;}
@@ -140,7 +142,7 @@ if(kc==='yes2')kbPixel();
       </ul>
       <p class="facts"><b>All ages</b> · 10:30 to 16:30 · Colares · Up to 30 people</p>
       <div class="btns">
-        <a class="btn primary" href="https://events.kambium.earth/checkout/new-session/id/9314775/chk/a66d615f0cc90706e5b39bc8201bd95f/">Book the Winter Arc →</a>
+        <a class="btn primary" href="https://events.kambium.earth/checkout/new-session/id/9314775/chk/a66d615f0cc90706e5b39bc8201bd95f/">Book the 4-Sunday Pass →</a>
         <a class="btn" style="border-color:var(--rust6);color:var(--rust6)" href="#sundays">See the six Sundays</a>
       </div>
     </div>
@@ -192,7 +194,7 @@ if(kc==='yes2')kbPixel();
           <h3>Camouflage, Invisibility and the Way of the Scout*</h3>
           <p class="q">How quietly can you move through the forest?</p>
           <ul class="dots"><li>Camouflage and disappearing into the landscape</li><li>Moving silently and unseen</li><li>A final game of stealth that draws on the whole winter</li></ul>
-          <p class="foot-note">*Open to Winter Arc members and anyone who joined 4 of the first 5 Sundays.</p>
+          <p class="foot-note">*Open to Winter Arc members, 4-Sunday Pass holders and anyone who joined 4 of the first 5 Sundays.</p>
         </article>
       </div>
     </div>
@@ -204,24 +206,23 @@ if(kc==='yes2')kbPixel();
   <div class="wrap">
     <h2>Two Ways to Join</h2>
     <div class="two">
-      <div class="way feature">
-        <h3>The Winter Arc</h3>
-        <p class="price"><b>€175</b> adult + child · <b>€160</b> adult · reduced from <b>€125</b></p>
-        <p>The five Sundays still to come, 13 Dec to 18 Apr. Come to four and it already costs less than four single tickets. A saving of €75 (30%) when you come to all five.</p>
+      <div class="way feature" data-until="2027-01-14T21:00:00Z">
+        <h3>The 4-Sunday Pass</h3>
+        <p class="price"><b>€160</b> adult + child · <b>€144</b> adult · reduced from <b>€112</b></p>
+        <p>All four Sundays left this winter, 17 Jan to 18 Apr, in one booking. You save 20% on single Sundays, and the last Sunday in April is yours.</p>
         <ul class="ticks">
-          <li>Five Sundays, 13 Dec to 18 Apr, in one booking</li>
-          <li>Exclusive access to session 6, The Way of the Scout</li>
+          <li>Four Sundays, 17 Jan to 18 Apr, in one booking</li>
+          <li>Your place at session 6, The Way of the Scout</li>
           <li>No late fees, no booking month by month</li>
-          <li>A flint flake, for making fire and as a cutting tool</li>
-          <li>Each extra child €50. Children 0 to 3 free</li>
+          <li>Reduced adult with a child €128. Each extra child €45. Children 0 to 3 free</li>
         </ul>
-        <p class="small"><b>On sale until Thursday 10 December, 9 PM.</b></p>
-        <div class="btns"><a class="btn primary" href="https://events.kambium.earth/checkout/new-session/id/9314775/chk/a66d615f0cc90706e5b39bc8201bd95f/">Book the Winter Arc →</a></div>
+        <p class="small"><b>On sale until Thursday 14 January, 9 PM.</b></p>
+        <div class="btns"><a class="btn primary" href="https://events.kambium.earth/checkout/new-session/id/9314775/chk/a66d615f0cc90706e5b39bc8201bd95f/">Book the 4-Sunday Pass →</a></div>
       </div>
       <div class="way">
         <h3>A Single Sunday</h3>
         <p class="price"><b>€50</b> adult + child · <b>€45</b> adult · <b>€35</b> reduced (limited places)</p>
-        <p>Not ready to join all Sundays? Start with one. You can book any single Sunday from November to March.</p>
+        <p>Not ready to join all Sundays? Start with one. You can book any single Sunday from January to March.</p>
         <ul class="ticks">
           <li>Pick the Sundays that fit your year</li>
           <li>Book by Thursday 9 PM. Late until Saturday 6 PM (+€10)</li>
@@ -311,26 +312,25 @@ if(kc==='yes2')kbPixel();
     <h2>Questions?</h2>
     <div class="cols">
       <div>
-        <p class="subhead">The Winter Arc &amp; eligibility</p>
-        <details><summary>What is the Winter Arc?</summary><p>The five Sundays still to come, 13 December to 18 April, in one booking, for less than the price of four single Sundays. €175 for an adult with a child, €160 for an adult, €140 reduced adult with a child, €125 reduced adult or elder 65+, €50 for each extra child, children 0 to 3 free.</p></details>
+        <p class="subhead">The 4-Sunday Pass &amp; eligibility</p>
+        <details><summary>What is the 4-Sunday Pass?</summary><p>The four Sundays left this winter, 17 January to 18 April, in one booking, 20% less than four single Sundays. €160 for an adult with a child, €144 for an adult, €128 reduced adult with a child, €112 reduced adult or elder 65+, €45 for each extra child, children 0 to 3 free. On sale until Thursday 14 January at 9 PM. Already in the Winter Arc? You're booked for all four.</p></details>
         <details><summary>Do I have to come to every Sunday?</summary><p>No. We encourage it, because the skills and the group build on each other. Your place on 18 April is held either way.</p></details>
-        <details><summary>Is it worth it if I can't make them all?</summary><p>If you can come to 4 or more, yes. Four single Sundays for an adult + child cost €200, the Winter Arc €175. Come to all five and you save €75. If you can only make 3 or fewer, single tickets cost less.</p></details>
-        <details><summary>I came on 29 November. Can I join the Winter Arc?</summary><p>Yes. We're emailing everyone who came a personal code, so what you paid for the 29th comes off the Winter Arc. Book it by Thursday 10 December at 9 PM.</p></details>
+        <details><summary>Is it worth it if I can't make them all?</summary><p>Four single Sundays for an adult + child cost €200, the pass €160. Come to all four and you save €40. It's also the only way to book 18 April unless you already came to 4 Sundays.</p></details>
         <details><summary>Why is 18 April different?</summary><p>Camouflage and scouting build on everything that comes before. We keep this day for people who have practised with us through the winter, so we can go deeper together. It's not a drop-in day.</p></details>
         <details><summary>I'm booking single days. Can I come in April?</summary><p>If you end up joining at least 4 of the first 5 Sundays, we'll email you an access code in March to book 18 April at the single price.</p></details>
       </div>
       <div>
         <p class="subhead">Booking &amp; the day</p>
         <details><summary>What if I book late?</summary><p>Book by Thursday 9 PM before each Sunday. Late bookings are open until Saturday 6 PM, at €10 extra on every ticket that includes an adult, reduced tickets too. Additional children's tickets have no late fee.</p></details>
-        <details><summary>Is there a reduced price?</summary><p>Yes, for elders 65 and over and anyone who needs it: €35 for an adult, €40 for an adult with a child. Places are limited each Sunday, and there are two reduced Winter Arc places this winter. Book early if you need one.</p></details>
+        <details><summary>Is there a reduced price?</summary><p>Yes, for elders 65 and over and anyone who needs it: €35 for an adult, €40 for an adult with a child. Places are limited each Sunday. Book early if you need one.</p></details>
         <details><summary>Do toddlers need a ticket?</summary><p>Yes, a free one if 3 years or younger, so we can plan for everyone.</p></details>
-        <details><summary>Can I give my place to someone else?</summary><p>Yes, one for one: an adult place to another adult, a child place to another child. Just tell us their name. This works for single Sundays and the Winter Arc.</p></details>
+        <details><summary>Can I give my place to someone else?</summary><p>Yes, one for one: an adult place to another adult, a child place to another child. Just tell us their name. This works for single Sundays, the pass and the Winter Arc.</p></details>
         <details><summary>Do you provide lunch?</summary><p>Bring a packed lunch and, if you like, something to share. On 7 March we cook over the fire and lunch is on us.</p></details>
         <details><summary>What if it rains?</summary><p>We go out anyway, dressed for it. Rain is part of learning to adapt to change, and a good day for tarp skills. We only cancel for severe weather, and we'll tell you by 6 PM on the Saturday before.</p></details>
         <details><summary>Can my child come without me?</summary><p>Everyone 17 and under comes with an adult. That adult can be a godparent, mentor or trusted friend.</p></details>
       </div>
     </div>
-    <div class="btns"><a class="btn primary" href="https://events.kambium.earth/checkout/new-session/id/9314775/chk/a66d615f0cc90706e5b39bc8201bd95f/">Book a Sunday or the Winter Arc →</a></div>
+    <div class="btns"><a class="btn primary" href="https://events.kambium.earth/checkout/new-session/id/9314775/chk/a66d615f0cc90706e5b39bc8201bd95f/">Book a Sunday or the 4-Sunday Pass →</a></div>
   </div>
 </section>
 
@@ -342,10 +342,10 @@ if(kc==='yes2')kbPixel();
   <div class="wrap cols">
     <div>
       <h2>Write to us</h2>
-      <p>Questions about the Sundays, the Winter Arc or reduced places? Write to us and we'll reply soon.</p>
+      <p>Questions about the Sundays, the pass or reduced places? Write to us and we'll reply soon.</p>
       <p style="margin-top:1rem"><a class="mail link" href="mailto:info@kambium.earth">info@kambium.earth</a></p>
       <div class="btns" style="margin-top:1.6rem">
-        <a class="btn sandbtn" href="https://events.kambium.earth/checkout/new-session/id/9314775/chk/a66d615f0cc90706e5b39bc8201bd95f/">Book a Sunday or the Winter Arc →</a>
+        <a class="btn sandbtn" href="https://events.kambium.earth/checkout/new-session/id/9314775/chk/a66d615f0cc90706e5b39bc8201bd95f/">Book a Sunday or the 4-Sunday Pass →</a>
       </div>
     </div>
     <div>

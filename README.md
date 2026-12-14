@@ -17,7 +17,7 @@ A plain HTML and CSS version of sundays.kambium.earth. There's no build step: op
 | joshua-melina.jpg | The black and white photo of you both |
 | band.jpg | Wide photo: hands at the fire |
 
-Extra photos already uploaded and free to use: card-fire.jpg, card-bowdrill.jpg, card-group.jpg, smoke.jpg.
+Unused photos (card-fire, card-bowdrill, card-group, smoke and the .jpg originals of hero, glance, details, band, sundays-wide) moved to _to_delete/ on 14 Dec 2026; the site uses the .webp versions.
 
 If a file is missing, a striped box with a label shows in its place. Keep each photo under about 400 KB (about 2000px wide is plenty).
 
