@@ -106,6 +106,7 @@ ul.ticks li{position:relative;padding-left:1.6em;margin:.45em 0;line-height:1.45
 ul.ticks li::before{content:"";position:absolute;left:.1em;top:.35em;width:.55em;height:.3em;border-left:2px solid var(--rust);border-bottom:2px solid var(--rust);transform:rotate(-45deg)}
 .way .btns{margin-top:auto}
 .small{font-size:.9rem}
+.way.gift{margin-top:24px}
 
 /* Testimonials (room for three) */
 .quote .context{margin:-.2rem 0 2rem;opacity:.85}
